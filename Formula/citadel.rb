@@ -7,27 +7,27 @@ class Citadel < Formula
   desc "CLI agent for the AceTeam Sovereign Compute Fabric"
   homepage "https://aceteam.ai"
   license "Apache-2.0"
-  version "2.273.0"
+  version "2.274.0"
 
   on_macos do
     on_arm do
       url "https://github.com/aceteam-ai/citadel-cli/releases/download/v#{version}/citadel_v#{version}_darwin_arm64.tar.gz"
-      sha256 "d05727226ab7db4341beafbc7a5f47252f9b35cb98bf2ee5143d1ac9c84b3e43"
+      sha256 "1d6f0736f2cab27ce91e279e5ea2b81d6630c24d2d678f3cfdc810857cde9c68"
     end
     on_intel do
       url "https://github.com/aceteam-ai/citadel-cli/releases/download/v#{version}/citadel_v#{version}_darwin_amd64.tar.gz"
-      sha256 "a060c0fcecab8681212d82f9478abce039c5dafc279200fa25d7a2eff4ba4109"
+      sha256 "065de18351b4e3712f449b764928cdd513b1ae7a936c290b7831536deec38f4c"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/aceteam-ai/citadel-cli/releases/download/v#{version}/citadel_v#{version}_linux_arm64.tar.gz"
-      sha256 "4d40739744d23af7e149ee6e48be4b025a7581272fc25faa49fc1ce4b2e4f193"
+      sha256 "e8ebcf15257dd4db831e8d859a1b7f4549bbcfa5a9dff6c5be1bddbc33d19e1a"
     end
     on_intel do
       url "https://github.com/aceteam-ai/citadel-cli/releases/download/v#{version}/citadel_v#{version}_linux_amd64.tar.gz"
-      sha256 "02e2c066e9b8a7e3c02589adeb2519b38d10a6af38b988702f5fbfb83a7ed303"
+      sha256 "e2deda68f4bdf1b460beeff558ca852f36cf3bb324b024d304ab37731788c9a9"
     end
   end
 
